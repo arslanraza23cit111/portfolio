@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arslan Raza — Web Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NOISE OVERLAY -->
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-ar">AR</span><span class="logo-dot">.</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <!-- Decorative blobs -->
+    <div class="blob blob-1" aria-hidden="true"></div>
+    <div class="blob blob-2" aria-hidden="true"></div>
+    <div class="blob blob-3" aria-hidden="true"></div>
+    <!-- Grid lines -->
+    <div class="hero-grid" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-badge reveal">
+          <span class="badge-dot"></span>
+          Available for opportunities
+        </div>
+        <h1 class="hero-name reveal delay-1">
+          <span class="name-line">Arslan</span>
+          <span class="name-line italic">Raza<span class="name-accent"></span></span>
+        </h1>
+        <p class="hero-role reveal delay-2">Web Developer</p>
+        <p class="hero-tagline reveal delay-3">
+          I build <em>responsive</em> and <em>user-friendly</em><br/>
+          web applications that make an impact.
+        </p>
+        <div class="hero-actions reveal delay-4">
+          <a href="#projects" class="btn btn-primary">
+            <span>View Projects</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-ghost">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-right reveal delay-2">
+        <div class="hero-card">
+          <div class="hc-top">
+            <div class="hc-avatar">AR</div>
+            <div class="hc-info">
+              <strong>Arslan Raza</strong>
+              <span>Web Developer</span>
+            </div>
+          </div>
+          <div class="hc-divider"></div>
+          <div class="hc-stats">
+            <div class="hc-stat">
+              <span class="hcs-num">8+</span>
+              <span class="hcs-label">Technologies</span>
+            </div>
+            <div class="hc-stat">
+              <span class="hcs-num">2+</span>
+              <span class="hcs-label">Projects</span>
+            </div>
+            <div class="hc-stat">
+              <span class="hcs-num">CIT</span>
+              <span class="hcs-label">Graduate</span>
+            </div>
+          </div>
+          <div class="hc-tags">
+            <span>Node.js</span><span>Express</span><span>MySQL</span><span>JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="hero-scroll" aria-label="Scroll down">
+      <div class="scroll-circle">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </div>
+      <span>Scroll</span>
+    </a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="about-layout">
+        <div class="about-sidebar reveal">
+          <div class="section-label">01 — About</div>
+          <div class="sidebar-img-wrap">
+            <div class="sidebar-img">
+              <div class="si-initials">AR</div>
+            </div>
+            <div class="si-deco"></div>
+          </div>
+          <div class="sidebar-links">
+            <a href="https://github.com/arslanraza" target="_blank" class="sl-link">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+            <a href="mailto:arslanraza@email.com" class="sl-link">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              Email Me
+            </a>
+          </div>
+        </div>
+        <div class="about-content reveal delay-2">
+          <h2 class="about-heading">
+            Passionate about<br/><em>crafting the web.</em>
+          </h2>
+          <p>Hey there! I'm <strong>Arslan Raza</strong>, a CIT graduate who found his calling in web development. I love the intersection of design and code — where a clean idea becomes a living, breathing digital experience.</p>
+          <p>My backend foundation in <mark>Node.js</mark>, <mark>Express</mark>, and <mark>MySQL</mark> pairs with a sharp eye for frontend detail. I care deeply about performance, accessibility, and the small touches that make users feel at home.</p>
+          <p>Currently seeking internship opportunities where I can contribute meaningfully, grow fast, and ship things that matter.</p>
+          <div class="about-cards">
+            <div class="ac-card">
+              <div class="ac-icon">⚡</div>
+              <div>
+                <strong>Fast Learner</strong>
+                <span>Adapts quickly to new stacks & challenges</span>
+              </div>
+            </div>
+            <div class="ac-card">
+              <div class="ac-icon">🎯</div>
+              <div>
+                <strong>Detail Oriented</strong>
+                <span>Pixel-perfect, clean, maintainable code</span>
+              </div>
+            </div>
+            <div class="ac-card">
+              <div class="ac-icon">🤝</div>
+              <div>
+                <strong>Team Player</strong>
+                <span>Collaborative, communicative, committed</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-top reveal">
+        <div class="section-label">02 — Skills</div>
+        <h2 class="section-heading">My <em>toolkit</em></h2>
+        <p class="section-sub">Technologies I work with every day to build great things.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card reveal delay-1" data-level="92">
+          <div class="sk-icon html">&#60;/&#62;</div>
+          <div class="sk-body">
+            <h3>HTML5</h3>
+            <p>Semantic, accessible markup</p>
+            <div class="sk-bar"><div class="sk-fill"></div></div>
+          </div>
+          <span class="sk-pct">92%</span>
+        </div>
+        <div class="skill-card reveal delay-2" data-level="88">
+          <div class="sk-icon css">{}</div>
+          <div class="sk-body">
+            <h3>CSS3</h3>
+            <p>Modern, responsive layouts</p>
+            <div class="sk-bar"><div class="sk-fill"></div></div>
+          </div>
+          <span class="sk-pct">88%</span>
+        </div>
+        <div class="skill-card reveal delay-1" data-level="83">
+          <div class="sk-icon js">JS</div>
+          <div class="sk-body">
+            <h3>JavaScript</h3>
+            <p>Dynamic, interactive UIs</p>
+            <div class="sk-bar"><div class="sk-fill"></div></div>
+          </div>
+          <span class="sk-pct">83%</span>
+        </div>
+        <div class="skill-card reveal delay-2" data-level="79">
+          <div class="sk-icon node">⬡</div>
+          <div class="sk-body">
+            <h3>Node.js</h3>
+            <p>Server-side JS runtime</p>
+            <div class="sk-bar"><div class="sk-fill"></div></div>
+          </div>
+          <span class="sk-pct">79%</span>
+        </div>
+        <div class="skill-card reveal delay-1" data-level="81">
+          <div class="sk-icon express">⚡</div>
+          <div class="sk-body">
+            <h3>Express.js</h3>
+            <p>Fast, minimal web framework</p>
+            <div class="sk-bar"><div class="sk-fill"></div></div>
+          </div>
+          <span class="sk-pct">81%</span>
+        </div>
+        <div class="skill-card reveal delay-2" data-level="75">
+          <div class="sk-icon mysql">⛁</div>
+          <div class="sk-body">
+            <h3>MySQL</h3>
+            <p>Relational database design</p>
+            <div class="sk-bar"><div class="sk-fill"></div></div>
+          </div>
+          <span class="sk-pct">75%</span>
+        </div>
+        <div class="skill-card reveal delay-1" data-level="86">
+          <div class="sk-icon bootstrap">▦</div>
+          <div class="sk-body">
+            <h3>Bootstrap / Tailwind</h3>
+            <p>Rapid UI frameworks</p>
+            <div class="sk-bar"><div class="sk-fill"></div></div>
+          </div>
+          <span class="sk-pct">86%</span>
+        </div>
+        <div class="skill-card reveal delay-2" data-level="80">
+          <div class="sk-icon git">⎇</div>
+          <div class="sk-body">
+            <h3>Git & GitHub</h3>
+            <p>Version control & collaboration</p>
+            <div class="sk-bar"><div class="sk-fill"></div></div>
+          </div>
+          <span class="sk-pct">80%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="blob blob-p1" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-top reveal">
+        <div class="section-label">03 — Projects</div>
+        <h2 class="section-heading">Featured <em>work</em></h2>
+        <p class="section-sub">Things I've built with care, curiosity, and lots of coffee.</p>
+      </div>
+
+      <!-- Project 1 -->
+      <div class="project-row reveal">
+        <div class="project-meta">
+          <span class="proj-num">01</span>
+          <div class="proj-tags">
+            <span>Full-Stack</span>
+            <span>Backend</span>
+          </div>
+        </div>
+        <div class="project-card-main">
+          <div class="pcm-header">
+            <div class="pcm-icon">💊</div>
+            <h3>Pharmacy Management System</h3>
+          </div>
+          <p class="pcm-desc">A comprehensive full-stack application to streamline pharmacy operations — handling inventory levels, recording sales transactions, managing user roles with secure authentication, and generating insightful reports.</p>
+          <div class="pcm-tech">
+            <span>Node.js</span>
+            <span>Express.js</span>
+            <span>MySQL</span>
+            <span>JavaScript</span>
+            <span>Bootstrap</span>
+          </div>
+          <div class="pcm-links">
+            <a href="#" class="btn btn-primary btn-sm" target="_blank">
+              Live Demo
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+            </a>
+            <a href="#" class="btn btn-outline btn-sm" target="_blank">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+        <div class="project-visual pv-pharmacy">
+          <div class="pv-inner">
+            <div class="pv-bar pv-bar-1"></div>
+            <div class="pv-bar pv-bar-2"></div>
+            <div class="pv-bar pv-bar-3"></div>
+            <div class="pv-line"></div>
+            <div class="pv-dot pv-dot-1"></div>
+            <div class="pv-dot pv-dot-2"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-row reverse reveal delay-1">
+        <div class="project-meta">
+          <span class="proj-num">02</span>
+          <div class="proj-tags">
+            <span>Frontend</span>
+            <span>Design</span>
+          </div>
+        </div>
+        <div class="project-card-main">
+          <div class="pcm-header">
+            <div class="pcm-icon">🌐</div>
+            <h3>Personal Portfolio Website</h3>
+          </div>
+          <p class="pcm-desc">A modern, fully responsive personal portfolio website designed to showcase skills, projects, and professional experience. Features smooth scroll animations, elegant typography, and a clean editorial layout built to impress recruiters.</p>
+          <div class="pcm-tech">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+          </div>
+          <div class="pcm-links">
+            <a href="#" class="btn btn-primary btn-sm" target="_blank">
+              Live Demo
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+            </a>
+            <a href="#" class="btn btn-outline btn-sm" target="_blank">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+        <div class="project-visual pv-portfolio">
+          <div class="pv-inner">
+            <div class="pv-circle pv-circle-1"></div>
+            <div class="pv-circle pv-circle-2"></div>
+            <div class="pv-rect"></div>
+            <div class="pv-lines">
+              <div></div><div></div><div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-wrap">
+        <div class="contact-left reveal">
+          <div class="section-label">04 — Contact</div>
+          <h2 class="section-heading">Let's <em>connect</em></h2>
+          <p class="contact-intro">I'm actively looking for internship opportunities. Have a role or project? Let's talk!</p>
+
+          <div class="contact-links">
+            <a href="mailto:arslanraza@email.com" class="cl-item">
+              <div class="cl-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div class="cl-text">
+                <span class="cl-label">Email</span>
+                <span class="cl-val">arslanraza@email.com</span>
+              </div>
+              <svg class="cl-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="tel:+923001234567" class="cl-item">
+              <div class="cl-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.02 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <div class="cl-text">
+                <span class="cl-label">Phone</span>
+                <span class="cl-val">+92 300 123 4567</span>
+              </div>
+              <svg class="cl-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="https://github.com/arslanraza" target="_blank" class="cl-item">
+              <div class="cl-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </div>
+              <div class="cl-text">
+                <span class="cl-label">GitHub</span>
+                <span class="cl-val">github.com/arslanraza</span>
+              </div>
+              <svg class="cl-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal delay-2" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Internship Opportunity" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-sending" style="display:none">Sending…</span>
+            <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+          <div class="form-success" id="formSuccess">
+            <span>✓</span> Message sent! I'll get back to you within 24 hours.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">AR<span class="logo-dot">.</span></span>
+        <p>Building the web, one line at a time.</p>
+      </div>
+      <div class="footer-center">
+        <p class="footer-copy">&copy; <span id="year"></span> Arslan Raza. All rights reserved.</p>
+      </div>
+      <div class="footer-nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
